@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Prononciation Magique",
+  "description": "Une application pour apprendre à prononcer correctement les formules magiques d'Harry Potter, avec les conseils du Professeur Dumbledore lui-même. Utilisez votre voix pour lancer des sorts et recevez des commentaires instantanés.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
